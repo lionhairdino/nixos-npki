@@ -1,0 +1,14 @@
+# 업체 배포 파일은 저장소에 넣지 않음 (재배포 불가)
+*.deb
+# Nix 빌드 결과
+result
+result-*
+# 인증서·개인키는 절대 커밋 금지
+NPKI/
+signCert.der
+signPri.key
+*.pfx
+*.p12
+*.pem
+*.key
+__pycache__/
